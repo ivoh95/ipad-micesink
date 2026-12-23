@@ -94,9 +94,9 @@ push)
     ipad "mv -f /tmp/.push.$$ '$dest'"
     ;;
 uninstall)
-    ipad 'killall MiceSink 2>/dev/null; dpkg -r local.micesink && uicache;
+    ipad 'killall MiceSink 2>/dev/null; dpkg -r io.github.ivoh95.micesink && uicache;
           rm -f /var/mobile/Library/Logs/MiceSink.log /var/mobile/Library/Logs/MiceSink.log.1 \
-                /var/mobile/Library/Preferences/local.micesink.plist'
+                /var/mobile/Library/Preferences/io.github.ivoh95.micesink.plist'
     ;;
 *)
     sed -n '2,10p' "$0"

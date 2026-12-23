@@ -17,12 +17,12 @@ The PC's firewall must let the iPad connect to TCP 7236 (the RTSP port of the so
 
 ## iPad
 
-- Package `local.micesink` → `/Applications/MiceSink.app` (includes the setuid-root helper
-  `p2ptool` for Wi-Fi Direct discovery)
+- Package `io.github.ivoh95.micesink` → `/Applications/MiceSink.app` (includes the
+  setuid-root helper `p2ptool` for Wi-Fi Direct discovery)
 - Log files `/var/mobile/Library/Logs/MiceSink.log` and `MiceSink.log.1` (rotated at 1 MB, so
   at most about 2 MB)
-- Preferences `/var/mobile/Library/Preferences/local.micesink.plist` (discovery switch, the
-  mDNS container ID)
+- Preferences `/var/mobile/Library/Preferences/io.github.ivoh95.micesink.plist` (discovery
+  switch, the mDNS container ID)
 
 Remove them with `scripts/ipad.sh uninstall`. Copies pushed for experiments
 (`scripts/ipad.sh push`) go to `/tmp` and are gone after a reboot.

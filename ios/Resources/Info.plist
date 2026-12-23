@@ -7,7 +7,7 @@
 	<key>CFBundleExecutable</key>
 	<string>MiceSink</string>
 	<key>CFBundleIdentifier</key>
-	<string>local.micesink</string>
+	<string>io.github.ivoh95.micesink</string>
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
@@ -62,7 +62,7 @@
 	<array>
 		<dict>
 			<key>CFBundleURLName</key>
-			<string>local.micesink</string>
+			<string>io.github.ivoh95.micesink</string>
 			<key>CFBundleURLSchemes</key>
 			<array>
 				<string>micesink</string>

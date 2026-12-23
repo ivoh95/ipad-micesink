@@ -1,9 +1,10 @@
-Package: local.micesink
+Package: io.github.ivoh95.micesink
 Name: MiceSink
 Version: 0.1.0
 Architecture: iphoneos-arm
-Description: Miracast over Infrastructure (MS-MICE) receiver.
-Maintainer: local
-Author: local
+Description: Miracast receiver (Miracast over Infrastructure, MS-MICE) for the iPad.
+Homepage: https://github.com/ivoh95/ipad-micesink
+Maintainer: Ivo H
+Author: Ivo H
 Section: Utilities
-Depends: firmware (>= 9.0)
+Depends: firmware (>= 9.0), uikittools

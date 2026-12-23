@@ -33,3 +33,4 @@ before-all::
 
 internal-stage::
 	$(ECHO_NOTHING)install -m 4755 p2p/build/p2ptool "$(THEOS_STAGING_DIR)/Applications/MiceSink.app/p2ptool"$(ECHO_END)
+	$(ECHO_NOTHING)chmod -R go-w "$(THEOS_STAGING_DIR)"$(ECHO_END)

@@ -22,9 +22,9 @@ Everything the scripts download stays inside this folder; see `MACHINE_CHANGES.m
 
 ## Requirements
 
-- **iPad**: on iOS 9 or 10 (see Devices), jailbroken, with OpenSSH, dpkg and uikittools
-  (`uicache`, `uiopen`).
-- **PC** (Linux):
+- **iPad**: on iOS 9 or 10 (see Devices), jailbroken, with dpkg and uikittools (`uicache`,
+  `uiopen`), and OpenSSH or a file manager such as Filza to install the package.
+- **PC**, only to build from source (Linux):
   - app: git, curl, xz, make and the host packages from
     [Theos' Linux guide](https://theos.dev/docs/installation-linux);
   - deploying: an OpenSSH client, and usbmuxd for USB;
@@ -47,11 +47,27 @@ Expected differences on other models:
 If you try it on another iPad, please open an issue with the device report form, whether
 it works or not.
 
-## Setup
+## Install
+
+No build tools are needed: download the `.deb` from the
+[Releases](https://github.com/ivoh95/ipad-micesink/releases) page and install it on the iPad,
+with a file manager such as Filza, or over SSH from any computer (Windows 10 and later
+include `ssh` and `scp`). Change the jailbreak's default root password first; the option is
+needed because the iPad's OpenSSH only offers `ssh-rsa` host keys:
+
+```sh
+scp -o HostKeyAlgorithms=+ssh-rsa io.github.ivoh95.micesink_0.1.0_iphoneos-arm.deb root@<ipad-ip>:/tmp/
+ssh -o HostKeyAlgorithms=+ssh-rsa root@<ipad-ip> dpkg -i /tmp/io.github.ivoh95.micesink_0.1.0_iphoneos-arm.deb
+```
+
+The app then appears as "Wireless Display" on the home screen. To remove it, uninstall it in
+Cydia or run `dpkg -r io.github.ivoh95.micesink`.
+
+## Build from source
 
 ```sh
 scripts/setup-toolchain.sh  # Theos + Linux iOS toolchain + iOS 10.3 SDK into tools/theos
-make -C ios package         # builds ios/packages/local.micesink_*.deb
+make -C ios package         # ios/packages/io.github.ivoh95.micesink_*.deb (FINALPACKAGE=1: release build)
 ```
 
 Give root on the iPad your SSH key (change the jailbreak's default root password first; the
