@@ -1,0 +1,9 @@
+Package: local.micesink
+Name: MiceSink
+Version: 0.1.0
+Architecture: iphoneos-arm
+Description: Miracast over Infrastructure (MS-MICE) receiver.
+Maintainer: local
+Author: local
+Section: Utilities
+Depends: firmware (>= 9.0)

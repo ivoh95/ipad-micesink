@@ -1,0 +1,16 @@
+# Downloaded toolchain and SDK, logs
+tools/
+
+# Personal settings for scripts/ipad.sh
+local.env
+
+# Build output
+linux/build/
+ios/.theos/
+ios/packages/
+ios/p2p/build/
+__pycache__/
+
+# Stream dumps
+*.h264
+*.aac

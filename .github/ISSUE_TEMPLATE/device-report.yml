@@ -1,0 +1,49 @@
+name: Device report
+description: Tell us whether MiceSink works on your iPad, whether it does or not.
+title: "Device report: "
+labels: ["device report"]
+body:
+  - type: input
+    id: device
+    attributes:
+      label: iPad model
+      placeholder: e.g. iPad 2 (Wi-Fi), iPad Air
+    validations:
+      required: true
+  - type: input
+    id: ios
+    attributes:
+      label: iOS version and jailbreak
+      placeholder: e.g. 9.3.5, Phoenix
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      placeholder: e.g. Windows 10 22H2, GNOME Network Displays 0.99
+    validations:
+      required: true
+  - type: checkboxes
+    id: works
+    attributes:
+      label: What works
+      options:
+        - label: The source finds the iPad
+        - label: It connects and shows video
+        - label: Audio plays
+        - label: Touch input reaches the source
+  - type: input
+    id: wifi-direct
+    attributes:
+      label: Wi-Fi Direct switch status
+      description: The second line of the "Wi-Fi Direct discovery" label on the waiting screen.
+      placeholder: e.g. Answering searches on channel 6 (2.4 GHz), or Unavailable
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes and log
+      description: >
+        What went wrong, if anything. A log excerpt helps (`scripts/ipad.sh log`); it contains
+        device and host names and addresses, so remove those before posting.
+      render: text

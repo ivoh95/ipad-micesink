@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Read Wi-Fi signal and link rate for the stats overlay (MSWiFi.m). -->
+	<key>com.apple.wifi.manager-access</key>
+	<true/>
+</dict>
+</plist>
