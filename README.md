@@ -1,4 +1,4 @@
-# MiceSink — Miracast over Infrastructure receiver for a jailbroken iPad
+# MiceSink — Miracast over Infrastructure receiver for jailbroken iPads
 
 A generic Miracast receiver for jailbroken iPads on iOS 9–10, developed on an iPad mini 1
 (A5, 1024×768, iOS 9.3.5). It supports only Miracast over Infrastructure (MS-MICE: discovery
@@ -71,7 +71,7 @@ IPAD_KEY=~/.ssh/ipad
 ## Linux: test the core
 
 ```sh
-make -C linux                                  # build/sinktest and build/sinktest-asan
+make -C linux                                  # linux/build/sinktest and sinktest-asan
 linux/build/sinktest-asan -x -o /tmp/v.h264 &  # sink, exits when the session ends
 python3 -I linux/fake_source.py --seconds 10   # add --loss 0.02 to exercise IDR recovery
 # touch input: the sink sends gestures, the source offers UIBC and decodes them
@@ -97,7 +97,8 @@ scripts/ipad.sh push FILE   # copy a file to /tmp on the iPad
 scripts/ipad.sh uninstall   # remove the app, its log and its settings
 ```
 
-The app advertises itself under the iPad's name. Three-finger tap toggles the stats overlay.
+The app is called "Wireless Display" on the home screen and advertises itself under the
+iPad's name. Three-finger tap toggles the stats overlay.
 To test the iPad without the desktop UI, use the fake source against it (the PC's firewall
 must let the iPad connect to TCP 7236):
 
